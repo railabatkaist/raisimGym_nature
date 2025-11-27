@@ -174,4 +174,9 @@ In the current implementation we assume:
 
 On other controllers (Xbox, PlayStation, non-Logitech pads, etc.) these indices may correspond to different physical sticks or buttons.
 
+### 5. Visualize policy
+
+You can visualize a trained policy using **raisimUnity**, which is shipped with raisimLib under `raisimLib/raisimUnity/<your_OS>`.  
+Launch the appropriate raisimUnity executable for your operating system and run the training/test script; the simulated robot will then be controlled by the trained policy and rendered in real time.
+
 ---
